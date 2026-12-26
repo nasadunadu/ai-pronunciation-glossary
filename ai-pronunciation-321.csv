@@ -1,0 +1,322 @@
+slug,term,category,ipa,us_respelling,ja_katakana,is_acronym,full_name,en_url,ja_url
+anthropic,Anthropic,companies,/ænˈθrɑːpɪk/,an-THROP-ik,アン・ソロ・ピック,false,,https://hhd.mykkai.com/en/pronounce/anthropic/,https://hhd.mykkai.com/ja/pronounce/anthropic/
+claude-code,Claude Code,agents,/klɔːd koʊd/,KLAWD kohd,クロード・コード,false,,https://hhd.mykkai.com/en/pronounce/claude-code/,https://hhd.mykkai.com/ja/pronounce/claude-code/
+gemini-helium,Gemini Helium,models,/ˈdʒemɪnaɪ ˈhiːliəm/,JEM-uh-nye HEE-lee-um,ジェミニ・ヘリウム,false,,https://hhd.mykkai.com/en/pronounce/gemini-helium/,https://hhd.mykkai.com/ja/pronounce/gemini-helium/
+opus-5-5,Opus 5.5,models,/ˈoʊpəs faɪv pɔɪnt faɪv/,OH-pus five-point-five,オーパス・ファイブポイントファイブ,false,,https://hhd.mykkai.com/en/pronounce/opus-5-5/,https://hhd.mykkai.com/ja/pronounce/opus-5-5/
+mcp,MCP,infra,/ˌem siː ˈpiː/,em-see-PEE,エム・シー・ピー,true,Model Context Protocol,https://hhd.mykkai.com/en/pronounce/mcp/,https://hhd.mykkai.com/ja/pronounce/mcp/
+mitnc,MITNC,infra,/ˌem aɪ tiː en ˈsiː/,em-eye-tee-en-SEE,エム・アイ・ティー・エヌ・シー,true,MIT + No Claude,https://hhd.mykkai.com/en/pronounce/mitnc/,https://hhd.mykkai.com/ja/pronounce/mitnc/
+antigravity,Antigravity,agents,/ˌæntiˈɡrævəti/,an-tee-GRAV-uh-tee,アンチグラビティ,false,,https://hhd.mykkai.com/en/pronounce/antigravity/,https://hhd.mykkai.com/ja/pronounce/antigravity/
+orca,Orca,agents,/ˈɔːrkə/,OR-kuh,オルカ,false,,https://hhd.mykkai.com/en/pronounce/orca/,https://hhd.mykkai.com/ja/pronounce/orca/
+hermes,Hermes,agents,/ˈhɜːrmiːz/,HUR-meez,ヘルメス,false,,https://hhd.mykkai.com/en/pronounce/hermes/,https://hhd.mykkai.com/ja/pronounce/hermes/
+mistral-5,Mistral 5,models,/mɪˈstrɑːl faɪv/,mi-STRAHL five,ミストラル・ファイブ,false,,https://hhd.mykkai.com/en/pronounce/mistral-5/,https://hhd.mykkai.com/ja/pronounce/mistral-5/
+muse-glimmer,Muse Glimmer,models,/mjuːz ˈɡlɪmər/,myooz GLIM-er,ミューズ・グリマー,false,,https://hhd.mykkai.com/en/pronounce/muse-glimmer/,https://hhd.mykkai.com/ja/pronounce/muse-glimmer/
+nemochonk,NemoChonk,models,/ˈniːmoʊ tʃɑːŋk/,NEE-moh chahnk,ニモ・チョンク,false,,https://hhd.mykkai.com/en/pronounce/nemochonk/,https://hhd.mykkai.com/ja/pronounce/nemochonk/
+perplexity,Perplexity,companies,/pərˈpleksəti/,per-PLEK-suh-tee,パープレキシティ,false,,https://hhd.mykkai.com/en/pronounce/perplexity/,https://hhd.mykkai.com/ja/pronounce/perplexity/
+gemini-titanium,Gemini Titanium,models,/ˈdʒemɪnaɪ taɪˈteɪniəm/,JEM-uh-nye tye-TAY-nee-um,ジェミニ・タイタニウム,false,,https://hhd.mykkai.com/en/pronounce/gemini-titanium/,https://hhd.mykkai.com/ja/pronounce/gemini-titanium/
+prime-intellect,Prime Intellect,companies,/praɪm ˈɪntəlekt/,prym IN-tuh-lekt,プライム・インテレクト,false,,https://hhd.mykkai.com/en/pronounce/prime-intellect/,https://hhd.mykkai.com/ja/pronounce/prime-intellect/
+smolswarm,SmolSwarm,agents,/smoʊl swɔːrm/,smohl sworm,スモールスウォーム,false,,https://hhd.mykkai.com/en/pronounce/smolswarm/,https://hhd.mykkai.com/ja/pronounce/smolswarm/
+deepseek,DeepSeek,models,/ˈdiːpsiːk/,DEEP-seek,ディープシーク,false,,https://hhd.mykkai.com/en/pronounce/deepseek/,https://hhd.mykkai.com/ja/pronounce/deepseek/
+claude,Claude,models,/klɔːd/,KLAWD,クロード,false,,https://hhd.mykkai.com/en/pronounce/claude/,https://hhd.mykkai.com/ja/pronounce/claude/
+lyria,Lyria,models,/ˈlɪriə/,LIR-ee-uh,リリア,false,,https://hhd.mykkai.com/en/pronounce/lyria/,https://hhd.mykkai.com/ja/pronounce/lyria/
+sglang,SGLang,infra,/ˌes dʒiː ˈlæŋ/,es-jee-LANG,エス・ジー・ラング,true,Structured Generation Language,https://hhd.mykkai.com/en/pronounce/sglang/,https://hhd.mykkai.com/ja/pronounce/sglang/
+ace-music,ACE-Music,models,/eɪs ˈmjuːzɪk/,ayss MYOO-zik,エース・ミュージック,false,,https://hhd.mykkai.com/en/pronounce/ace-music/,https://hhd.mykkai.com/ja/pronounce/ace-music/
+gemini-live-duplex,Gemini Live Duplex,models,/ˈdʒemɪnaɪ laɪv ˈduːpleks/,JEM-uh-nye lyv DOO-pleks,ジェミニ・ライブ・デュプレックス,false,,https://hhd.mykkai.com/en/pronounce/gemini-live-duplex/,https://hhd.mykkai.com/ja/pronounce/gemini-live-duplex/
+cognition,Cognition,companies,/kɑːɡˈnɪʃən/,kog-NISH-un,コグニション,false,,https://hhd.mykkai.com/en/pronounce/cognition/,https://hhd.mykkai.com/ja/pronounce/cognition/
+wispr-flow,Wispr Flow,agents,/ˈwɪspər floʊ/,WIS-per floh,ウィスパー・フロー,false,,https://hhd.mykkai.com/en/pronounce/wispr-flow/,https://hhd.mykkai.com/ja/pronounce/wispr-flow/
+scaledown,ScaleDown,models,/skeɪl daʊn/,SKAYL-down,スケールダウン,false,,https://hhd.mykkai.com/en/pronounce/scaledown/,https://hhd.mykkai.com/ja/pronounce/scaledown/
+tokenizers,Tokenizers,infra,/ˈtoʊkənaɪzərz/,TOH-kuh-nye-zerz,トークナイザーズ,false,,https://hhd.mykkai.com/en/pronounce/tokenizers/,https://hhd.mykkai.com/ja/pronounce/tokenizers/
+gpt-6-3-astra,GPT-6.3 Astra,models,/ˌdʒiːpiːˈtiː sɪks pɔɪnt θriː ˈæstrə/,jee-pee-TEE six-point-three AS-truh,ジーピーティー・シックスポイントスリー・アストラ,false,,https://hhd.mykkai.com/en/pronounce/gpt-6-3-astra/,https://hhd.mykkai.com/ja/pronounce/gpt-6-3-astra/
+nano-banana,Nano Banana,models,/ˈnænoʊ bəˈnænə/,NAN-oh buh-NAN-uh,ナノ・バナナ,false,,https://hhd.mykkai.com/en/pronounce/nano-banana/,https://hhd.mykkai.com/ja/pronounce/nano-banana/
+gemini,Gemini,models,/ˈdʒemɪnaɪ/,JEM-uh-nye,ジェミニ,false,,https://hhd.mykkai.com/en/pronounce/gemini/,https://hhd.mykkai.com/ja/pronounce/gemini/
+grok,Grok,models,/ɡrɑːk/,GROK,グロック,false,,https://hhd.mykkai.com/en/pronounce/grok/,https://hhd.mykkai.com/ja/pronounce/grok/
+flux,FLUX,models,/flʌks/,FLUKS,フラックス,false,,https://hhd.mykkai.com/en/pronounce/flux/,https://hhd.mykkai.com/ja/pronounce/flux/
+navier-stokes,Navier-Stokes,infra,/ˌnævieɪ ˈstoʊks/,nah-VYAY stohks,ナビエ・ストークス,false,,https://hhd.mykkai.com/en/pronounce/navier-stokes/,https://hhd.mykkai.com/ja/pronounce/navier-stokes/
+midjourney,Midjourney,companies,/ˈmɪddʒɜːrni/,mid-JUR-nee,ミッドジャーニー,false,,https://hhd.mykkai.com/en/pronounce/midjourney/,https://hhd.mykkai.com/ja/pronounce/midjourney/
+arc-agi,ARC-AGI,infra,/ɑːrk ˌeɪ dʒiː ˈaɪ/,ark ay-jee-EYE,アーク・エージーアイ,true,Abstraction and Reasoning Corpus for Artificial General Intelligence,https://hhd.mykkai.com/en/pronounce/arc-agi/,https://hhd.mykkai.com/ja/pronounce/arc-agi/
+colossus,Colossus,infra,/kəˈlɑːsəs/,kuh-LOS-us,コロッサス,false,,https://hhd.mykkai.com/en/pronounce/colossus/,https://hhd.mykkai.com/ja/pronounce/colossus/
+jepa,JEPA,models,/ˈdʒepə/,JEP-uh,ジェパ,true,Joint-Embedding Predictive Architecture,https://hhd.mykkai.com/en/pronounce/jepa/,https://hhd.mykkai.com/ja/pronounce/jepa/
+alphafold-kinome,AlphaFold Kinome,models,/ˈælfəfoʊld ˈkaɪnoʊm/,AL-fuh-fohld KYE-nohm,アルファフォールド・キノーム,false,,https://hhd.mykkai.com/en/pronounce/alphafold-kinome/,https://hhd.mykkai.com/ja/pronounce/alphafold-kinome/
+ideogram,Ideogram,companies,/ˈɪdiəɡræm/,ID-ee-uh-gram,イデオグラム,false,,https://hhd.mykkai.com/en/pronounce/ideogram/,https://hhd.mykkai.com/ja/pronounce/ideogram/
+qwen,Qwen,models,/tʃwen/,KWEN,クウェン,false,,https://hhd.mykkai.com/en/pronounce/qwen/,https://hhd.mykkai.com/ja/pronounce/qwen/
+nvidia,NVIDIA,companies,/ɪnˈvɪdiə/,in-VID-ee-uh,エヌビディア,false,,https://hhd.mykkai.com/en/pronounce/nvidia/,https://hhd.mykkai.com/ja/pronounce/nvidia/
+inkling,Inkling,models,/ˈɪŋklɪŋ/,INK-ling,インクリング,false,,https://hhd.mykkai.com/en/pronounce/inkling/,https://hhd.mykkai.com/ja/pronounce/inkling/
+sculta,Sculta,infra,/ˈskʌltə/,SKUL-tuh,スクルタ,false,,https://hhd.mykkai.com/en/pronounce/sculta/,https://hhd.mykkai.com/ja/pronounce/sculta/
+cursor,Cursor,agents,/ˈkɜːrsər/,KUR-ser,カーソル,false,,https://hhd.mykkai.com/en/pronounce/cursor/,https://hhd.mykkai.com/ja/pronounce/cursor/
+ollama,Ollama,infra,/oʊˈlɑːmə/,oh-LAH-muh,オラマ,false,,https://hhd.mykkai.com/en/pronounce/ollama/,https://hhd.mykkai.com/ja/pronounce/ollama/
+amazon-ergo,Amazon Ergo,models,/ˈæməzɑːn ˈɜːrɡoʊ/,AM-uh-zon UR-goh,アマゾン・エルゴ,false,,https://hhd.mykkai.com/en/pronounce/amazon-ergo/,https://hhd.mykkai.com/ja/pronounce/amazon-ergo/
+gemini-neon,Gemini Neon,models,/ˈdʒemɪnaɪ ˈniːɑːn/,JEM-uh-nye NEE-on,ジェミニ・ネオン,false,,https://hhd.mykkai.com/en/pronounce/gemini-neon/,https://hhd.mykkai.com/ja/pronounce/gemini-neon/
+glm-5-4,GLM-5.4,models,/ˌdʒiː el ˈem faɪv pɔɪnt fɔːr/,jee-el-EM five-point-four,ジーエルエム・ファイブポイントフォー,false,,https://hhd.mykkai.com/en/pronounce/glm-5-4/,https://hhd.mykkai.com/ja/pronounce/glm-5-4/
+unsloth,Unsloth,infra,/ʌnˈslɔːθ/,un-SLAWTH,アンスロス,false,,https://hhd.mykkai.com/en/pronounce/unsloth/,https://hhd.mykkai.com/ja/pronounce/unsloth/
+openrouter,OpenRouter,infra,/ˈoʊpənˌraʊtər/,OH-pun ROW-ter,オープンルーター,false,,https://hhd.mykkai.com/en/pronounce/openrouter/,https://hhd.mykkai.com/ja/pronounce/openrouter/
+minimax,MiniMax,companies,/ˈmɪnimæks/,MIN-ee-maks,ミニマックス,false,,https://hhd.mykkai.com/en/pronounce/minimax/,https://hhd.mykkai.com/ja/pronounce/minimax/
+openclaw,OpenClaw,agents,/ˈoʊpənklɔː/,OH-pun-klaw,オープンクロー,false,,https://hhd.mykkai.com/en/pronounce/openclaw/,https://hhd.mykkai.com/ja/pronounce/openclaw/
+mimo,MiMo,models,/ˈmiːmoʊ/,MEE-moh,ミモ,false,,https://hhd.mykkai.com/en/pronounce/mimo/,https://hhd.mykkai.com/ja/pronounce/mimo/
+vllm,vLLM,infra,/viː el el ˈem/,vee-el-el-EM,ブイ・エル・エル・エム,true,Virtual Large Language Model,https://hhd.mykkai.com/en/pronounce/vllm/,https://hhd.mykkai.com/ja/pronounce/vllm/
+supabase,Supabase,infra,/ˈsuːpəbeɪs/,SOO-puh-bayss,スーパーベース,false,,https://hhd.mykkai.com/en/pronounce/supabase/,https://hhd.mykkai.com/ja/pronounce/supabase/
+chatgpt,ChatGPT,models,/ˌtʃæt dʒiː piː ˈtiː/,chat-jee-pee-TEE,チャットジーピーティー,true,Chat Generative Pre-trained Transformer,https://hhd.mykkai.com/en/pronounce/chatgpt/,https://hhd.mykkai.com/ja/pronounce/chatgpt/
+trae,Trae,agents,/treɪ/,TRAY,トレイ,false,,https://hhd.mykkai.com/en/pronounce/trae/,https://hhd.mykkai.com/ja/pronounce/trae/
+latex,LaTeX,infra,/ˈleɪtek/,LAY-tek,ラテック,false,,https://hhd.mykkai.com/en/pronounce/latex/,https://hhd.mykkai.com/ja/pronounce/latex/
+vite,Vite,infra,/viːt/,VEET,ヴィート,false,,https://hhd.mykkai.com/en/pronounce/vite/,https://hhd.mykkai.com/ja/pronounce/vite/
+manus,Manus,agents,/ˈmɑːnəs/,MAH-nus,マヌス,false,,https://hhd.mykkai.com/en/pronounce/manus/,https://hhd.mykkai.com/ja/pronounce/manus/
+json,JSON,infra,/ˈdʒeɪsən/,JAY-sun,ジェイソン,true,JavaScript Object Notation,https://hhd.mykkai.com/en/pronounce/json/,https://hhd.mykkai.com/ja/pronounce/json/
+arxiv,arXiv,infra,/ˈɑːrkaɪv/,AR-kyv,アーカイブ,false,,https://hhd.mykkai.com/en/pronounce/arxiv/,https://hhd.mykkai.com/ja/pronounce/arxiv/
+postgresql,PostgreSQL,infra,/ˈpoʊstɡres kjuː el/,POHST-gres-kyoo-EL,ポストグレスキューエル,false,,https://hhd.mykkai.com/en/pronounce/postgresql/,https://hhd.mykkai.com/ja/pronounce/postgresql/
+suno,Suno,models,/ˈsuːnoʊ/,SOO-noh,スーノ,false,,https://hhd.mykkai.com/en/pronounce/suno/,https://hhd.mykkai.com/ja/pronounce/suno/
+gemma,Gemma,models,/ˈdʒemə/,JEM-uh,ジェマ,false,,https://hhd.mykkai.com/en/pronounce/gemma/,https://hhd.mykkai.com/ja/pronounce/gemma/
+agentic,Agentic,agents,/əˈdʒentɪk/,uh-JEN-tik,エージェンティック,false,,https://hhd.mykkai.com/en/pronounce/agentic/,https://hhd.mykkai.com/ja/pronounce/agentic/
+oauth,OAuth,infra,/ˈoʊɔːθ/,OH-awth,オーオース,true,Open Authorization,https://hhd.mykkai.com/en/pronounce/oauth/,https://hhd.mykkai.com/ja/pronounce/oauth/
+rouge,ROUGE,infra,/ruːʒ/,ROOZH,ルージュ,true,Recall-Oriented Understudy for Gisting Evaluation,https://hhd.mykkai.com/en/pronounce/rouge/,https://hhd.mykkai.com/ja/pronounce/rouge/
+yaml,YAML,infra,/ˈjæməl/,YAM-ul,ヤムル,true,YAML Ain't Markup Language,https://hhd.mykkai.com/en/pronounce/yaml/,https://hhd.mykkai.com/ja/pronounce/yaml/
+palantir,Palantir,companies,/ˈpælənˌtɪər/,PAL-un-teer,パランティア,false,,https://hhd.mykkai.com/en/pronounce/palantir/,https://hhd.mykkai.com/ja/pronounce/palantir/
+llm,LLM,models,/ˌel el ˈem/,el-el-EM,エル・エル・エム,true,Large Language Model,https://hhd.mykkai.com/en/pronounce/llm/,https://hhd.mykkai.com/ja/pronounce/llm/
+veo,Veo,models,/ˈviːoʊ/,VEE-oh,ヴィオ,false,,https://hhd.mykkai.com/en/pronounce/veo/,https://hhd.mykkai.com/ja/pronounce/veo/
+dario-amodei,Dario Amodei,companies,/ˈdɑːrioʊ ˌæməˈdeɪi/,DAH-ree-oh am-uh-DAY-ee,ダリオ・アモデイ,false,,https://hhd.mykkai.com/en/pronounce/dario-amodei/,https://hhd.mykkai.com/ja/pronounce/dario-amodei/
+mistral,Mistral,models,/mɪˈstrɑːl/,mi-STRAHL,ミストラル,false,,https://hhd.mykkai.com/en/pronounce/mistral/,https://hhd.mykkai.com/ja/pronounce/mistral/
+jupyter,Jupyter,infra,/ˈdʒuːpɪtər/,JOO-pih-ter,ジュピター,false,,https://hhd.mykkai.com/en/pronounce/jupyter/,https://hhd.mykkai.com/ja/pronounce/jupyter/
+canva,Canva,companies,/ˈkænvə/,KAN-vuh,キャンバ,false,,https://hhd.mykkai.com/en/pronounce/canva/,https://hhd.mykkai.com/ja/pronounce/canva/
+gaussian,Gaussian,models,/ˈɡaʊsiən/,GOW-see-un,ガウシアン,false,,https://hhd.mykkai.com/en/pronounce/gaussian/,https://hhd.mykkai.com/ja/pronounce/gaussian/
+nebius,Nebius,companies,/ˈnebiəs/,NEB-ee-us,ネビウス,false,,https://hhd.mykkai.com/en/pronounce/nebius/,https://hhd.mykkai.com/ja/pronounce/nebius/
+sqlite,SQLite,infra,/ˌes kjuː ˈlaɪt/,es-kyoo-LYTE,エスキューライト,false,,https://hhd.mykkai.com/en/pronounce/sqlite/,https://hhd.mykkai.com/ja/pronounce/sqlite/
+kubernetes,Kubernetes,infra,/ˌkuːbərˈnetiːz/,koo-ber-NET-eez,クーバネティス,false,,https://hhd.mykkai.com/en/pronounce/kubernetes/,https://hhd.mykkai.com/ja/pronounce/kubernetes/
+jensen-huang,Jensen Huang,companies,/ˈdʒensən hwɑːŋ/,JEN-sun HWAHNG,ジェンスン・ファン,false,,https://hhd.mykkai.com/en/pronounce/jensen-huang/,https://hhd.mykkai.com/ja/pronounce/jensen-huang/
+higgsfield,Higgsfield,agents,/ˈhɪɡzfiːld/,HIGZ-feeld,ヒッグスフィールド,false,,https://hhd.mykkai.com/en/pronounce/higgsfield/,https://hhd.mykkai.com/ja/pronounce/higgsfield/
+vercel,Vercel,companies,/vɜːrˈsel/,ver-SEL,ヴァーセル,false,,https://hhd.mykkai.com/en/pronounce/vercel/,https://hhd.mykkai.com/ja/pronounce/vercel/
+kiro,Kiro,agents,/ˈkiːroʊ/,KEE-roh,キロ,false,,https://hhd.mykkai.com/en/pronounce/kiro/,https://hhd.mykkai.com/ja/pronounce/kiro/
+rag,RAG,agents,/ræɡ/,RAG,ラグ,true,Retrieval-Augmented Generation,https://hhd.mykkai.com/en/pronounce/rag/,https://hhd.mykkai.com/ja/pronounce/rag/
+cline,Cline,agents,/klaɪn/,KLYNE,クライン,false,,https://hhd.mykkai.com/en/pronounce/cline/,https://hhd.mykkai.com/ja/pronounce/cline/
+bleu,BLEU,infra,/bluː/,BLOO,ブルー,true,Bilingual Evaluation Understudy,https://hhd.mykkai.com/en/pronounce/bleu/,https://hhd.mykkai.com/ja/pronounce/bleu/
+modal,Modal,companies,/ˈmoʊdəl/,MOH-dul,モーダル,false,,https://hhd.mykkai.com/en/pronounce/modal/,https://hhd.mykkai.com/ja/pronounce/modal/
+neurips,NeurIPS,infra,/ˈnjʊərɪps/,NYOOR-ips,ニューリップス,true,Conference on Neural Information Processing Systems,https://hhd.mykkai.com/en/pronounce/neurips/,https://hhd.mykkai.com/ja/pronounce/neurips/
+scikit-learn,Scikit-learn,infra,/ˈsaɪkɪt lɜːrn/,SYE-kit lurn,サイキット・ラーン,false,,https://hhd.mykkai.com/en/pronounce/scikit-learn/,https://hhd.mykkai.com/ja/pronounce/scikit-learn/
+nemotron,Nemotron,models,/ˈniːmoʊtrɑːn/,NEE-moh-tron,ニモトロン,false,,https://hhd.mykkai.com/en/pronounce/nemotron/,https://hhd.mykkai.com/ja/pronounce/nemotron/
+sora,Sora,models,/ˈsɔːrə/,SOR-uh,ソラ,false,,https://hhd.mykkai.com/en/pronounce/sora/,https://hhd.mykkai.com/ja/pronounce/sora/
+docker,Docker,infra,/ˈdɑːkər/,DAH-ker,ドッカー,false,,https://hhd.mykkai.com/en/pronounce/docker/,https://hhd.mykkai.com/ja/pronounce/docker/
+llama,Llama,models,/ˈlɑːmə/,LAH-muh,ラマ,true,Large Language Model Meta AI,https://hhd.mykkai.com/en/pronounce/llama/,https://hhd.mykkai.com/ja/pronounce/llama/
+n8n,n8n,agents,/ˌen eɪt ˈen/,en-ayt-EN,エヌ・エイト・エヌ,true,Nodemation,https://hhd.mykkai.com/en/pronounce/n8n/,https://hhd.mykkai.com/ja/pronounce/n8n/
+cuda,CUDA,infra,/ˈkuːdə/,KOO-duh,クーダ,true,Compute Unified Device Architecture,https://hhd.mykkai.com/en/pronounce/cuda/,https://hhd.mykkai.com/ja/pronounce/cuda/
+lora,LoRA,models,/ˈlɔːrə/,LOR-uh,ローラ,true,Low-Rank Adaptation,https://hhd.mykkai.com/en/pronounce/lora/,https://hhd.mykkai.com/ja/pronounce/lora/
+epoch,Epoch,models,/ˈepək/,EP-uk,エポック,false,,https://hhd.mykkai.com/en/pronounce/epoch/,https://hhd.mykkai.com/ja/pronounce/epoch/
+cloudflare,Cloudflare,companies,/ˈklaʊdflɛr/,KLOWD-flair,クラウドフレア,false,,https://hhd.mykkai.com/en/pronounce/cloudflare/,https://hhd.mykkai.com/ja/pronounce/cloudflare/
+wasserstein,Wasserstein,models,/ˈvɑːsərʃtaɪn/,VAH-ser-shtyne,ヴァッサーシュタイン,false,,https://hhd.mykkai.com/en/pronounce/wasserstein/,https://hhd.mykkai.com/ja/pronounce/wasserstein/
+prometheus,Prometheus,infra,/prəˈmiːθiəs/,pruh-MEE-thee-us,プロメテウス,false,,https://hhd.mykkai.com/en/pronounce/prometheus/,https://hhd.mykkai.com/ja/pronounce/prometheus/
+elevenlabs,ElevenLabs,companies,/ɪˈlevən læbz/,ih-LEV-un labz,イレブンラブズ,false,,https://hhd.mykkai.com/en/pronounce/elevenlabs/,https://hhd.mykkai.com/ja/pronounce/elevenlabs/
+ablation,Ablation,models,/əˈbleɪʃən/,uh-BLAY-shun,アブレーション,false,,https://hhd.mykkai.com/en/pronounce/ablation/,https://hhd.mykkai.com/ja/pronounce/ablation/
+haiku,Haiku,models,/ˈhaɪkuː/,HYE-koo,ハイク,false,,https://hhd.mykkai.com/en/pronounce/haiku/,https://hhd.mykkai.com/ja/pronounce/haiku/
+phi,Phi,models,/faɪ/,FYE,ファイ,false,,https://hhd.mykkai.com/en/pronounce/phi/,https://hhd.mykkai.com/ja/pronounce/phi/
+numpy,NumPy,infra,/ˈnʌmpaɪ/,NUM-pye,ナムパイ,true,Numerical Python,https://hhd.mykkai.com/en/pronounce/numpy/,https://hhd.mykkai.com/ja/pronounce/numpy/
+codex,Codex,agents,/ˈkoʊdeks/,KOH-deks,コーデックス,false,,https://hhd.mykkai.com/en/pronounce/codex/,https://hhd.mykkai.com/ja/pronounce/codex/
+andrej-karpathy,Andrej Karpathy,companies,/ˈɑːndreɪ kɑːrˈpɑːθi/,AHN-dray kar-PAH-thee,アンドレイ・カーパシー,false,,https://hhd.mykkai.com/en/pronounce/andrej-karpathy/,https://hhd.mykkai.com/ja/pronounce/andrej-karpathy/
+scipy,SciPy,infra,/ˈsaɪpaɪ/,SYE-pye,サイパイ,true,Scientific Python,https://hhd.mykkai.com/en/pronounce/scipy/,https://hhd.mykkai.com/ja/pronounce/scipy/
+ansible,Ansible,infra,/ˈænsəbəl/,AN-suh-bul,アンシブル,false,,https://hhd.mykkai.com/en/pronounce/ansible/,https://hhd.mykkai.com/ja/pronounce/ansible/
+mysql,MySQL,infra,/maɪ ˌes kjuː ˈel/,my-es-kyoo-EL,マイエスキューエル,false,,https://hhd.mykkai.com/en/pronounce/mysql/,https://hhd.mykkai.com/ja/pronounce/mysql/
+notebooklm,NotebookLM,agents,/ˈnoʊtbʊk ˌel ˈem/,NOHT-book el-EM,ノートブックエルエム,false,,https://hhd.mykkai.com/en/pronounce/notebooklm/,https://hhd.mykkai.com/ja/pronounce/notebooklm/
+kaggle,Kaggle,infra,/ˈkæɡəl/,KAG-ul,カグル,false,,https://hhd.mykkai.com/en/pronounce/kaggle/,https://hhd.mykkai.com/ja/pronounce/kaggle/
+seedance,Seedance,models,/ˈsiːdæns/,SEE-dans,シーダンス,false,,https://hhd.mykkai.com/en/pronounce/seedance/,https://hhd.mykkai.com/ja/pronounce/seedance/
+nginx,Nginx,infra,/ˈendʒɪn eks/,EN-jin-eks,エンジンエックス,false,,https://hhd.mykkai.com/en/pronounce/nginx/,https://hhd.mykkai.com/ja/pronounce/nginx/
+vibe-coding,Vibe Coding,agents,/vaɪb ˈkoʊdɪŋ/,VYB KOH-ding,バイブコーディング,false,,https://hhd.mykkai.com/en/pronounce/vibe-coding/,https://hhd.mykkai.com/ja/pronounce/vibe-coding/
+openai,OpenAI,companies,/ˈoʊpən ˌeɪ ˈaɪ/,OH-pun ay-EYE,オープンエーアイ,false,,https://hhd.mykkai.com/en/pronounce/openai/,https://hhd.mykkai.com/ja/pronounce/openai/
+obsidian,Obsidian,agents,/əbˈsɪdiən/,ub-SID-ee-un,オブシディアン,false,,https://hhd.mykkai.com/en/pronounce/obsidian/,https://hhd.mykkai.com/ja/pronounce/obsidian/
+faiss,FAISS,infra,/feɪs/,FAYSS,フェイス,true,Facebook AI Similarity Search,https://hhd.mykkai.com/en/pronounce/faiss/,https://hhd.mykkai.com/ja/pronounce/faiss/
+relu,ReLU,models,/ˈreluː/,REL-oo,レルー,true,Rectified Linear Unit,https://hhd.mykkai.com/en/pronounce/relu/,https://hhd.mykkai.com/ja/pronounce/relu/
+regex,RegEx,infra,/ˈredʒeks/,REJ-eks,レジェックス,true,Regular Expression,https://hhd.mykkai.com/en/pronounce/regex/,https://hhd.mykkai.com/ja/pronounce/regex/
+colab,Colab,infra,/ˈkoʊlæb/,KOH-lab,コラボ,true,Google Colaboratory,https://hhd.mykkai.com/en/pronounce/colab/,https://hhd.mykkai.com/ja/pronounce/colab/
+redis,Redis,infra,/ˈredɪs/,RED-is,レディス,true,Remote Dictionary Server,https://hhd.mykkai.com/en/pronounce/redis/,https://hhd.mykkai.com/ja/pronounce/redis/
+mercor,Mercor,companies,/ˈmɜːrkɔːr/,MUR-kor,マーコー,false,,https://hhd.mykkai.com/en/pronounce/mercor/,https://hhd.mykkai.com/ja/pronounce/mercor/
+onnx,ONNX,infra,/ˈɑːnɪks/,ON-iks,オニキス,true,Open Neural Network Exchange,https://hhd.mykkai.com/en/pronounce/onnx/,https://hhd.mykkai.com/ja/pronounce/onnx/
+bayesian,Bayesian,models,/ˈbeɪziən/,BAY-zhee-un,ベイジアン,false,,https://hhd.mykkai.com/en/pronounce/bayesian/,https://hhd.mykkai.com/ja/pronounce/bayesian/
+streamlit,Streamlit,infra,/ˈstriːmlɪt/,STREEM-lit,ストリームリット,false,,https://hhd.mykkai.com/en/pronounce/streamlit/,https://hhd.mykkai.com/ja/pronounce/streamlit/
+parquet,Parquet,infra,/pɑːrˈkeɪ/,par-KAY,パーケット,false,,https://hhd.mykkai.com/en/pronounce/parquet/,https://hhd.mykkai.com/ja/pronounce/parquet/
+heuristic,Heuristic,models,/hjʊˈrɪstɪk/,hyoo-RIS-tik,ヒューリスティック,false,,https://hhd.mykkai.com/en/pronounce/heuristic/,https://hhd.mykkai.com/ja/pronounce/heuristic/
+milvus,Milvus,infra,/ˈmɪlvəs/,MIL-vus,ミルバス,false,,https://hhd.mykkai.com/en/pronounce/milvus/,https://hhd.mykkai.com/ja/pronounce/milvus/
+ragas,Ragas,agents,/ˈrɑːɡəs/,RAH-gus,ラガス,true,Retrieval-Augmented Generation Assessment,https://hhd.mykkai.com/en/pronounce/ragas/,https://hhd.mykkai.com/ja/pronounce/ragas/
+keras,Keras,infra,/ˈkerəs/,KER-us,ケラス,false,,https://hhd.mykkai.com/en/pronounce/keras/,https://hhd.mykkai.com/ja/pronounce/keras/
+qdrant,Qdrant,infra,/ˈkwɑːdrənt/,KWAH-drant,クアドラント,false,,https://hhd.mykkai.com/en/pronounce/qdrant/,https://hhd.mykkai.com/ja/pronounce/qdrant/
+triton,Triton,infra,/ˈtraɪtən/,TRY-tun,トリトン,false,,https://hhd.mykkai.com/en/pronounce/triton/,https://hhd.mykkai.com/ja/pronounce/triton/
+sonnet,Sonnet,models,/ˈsɑːnɪt/,SAH-nit,ソネット,false,,https://hhd.mykkai.com/en/pronounce/sonnet/,https://hhd.mykkai.com/ja/pronounce/sonnet/
+comfyui,ComfyUI,infra,/ˈkʌmfi juːˈaɪ/,KUM-fee yoo-EYE,コンフィユーアイ,false,,https://hhd.mykkai.com/en/pronounce/comfyui/,https://hhd.mykkai.com/ja/pronounce/comfyui/
+pytorch,PyTorch,infra,/ˈpaɪtɔːrtʃ/,PYE-torch,パイトーチ,false,,https://hhd.mykkai.com/en/pronounce/pytorch/,https://hhd.mykkai.com/ja/pronounce/pytorch/
+hugging-face,Hugging Face,companies,/ˈhʌɡɪŋ feɪs/,HUG-ing fayss,ハギングフェイス,false,,https://hhd.mykkai.com/en/pronounce/hugging-face/,https://hhd.mykkai.com/ja/pronounce/hugging-face/
+ffmpeg,FFmpeg,infra,/ˌef ef ˈempeɡ/,ef-ef-EM-peg,エフエフエムペグ,true,Fast Forward Moving Picture Experts Group,https://hhd.mykkai.com/en/pronounce/ffmpeg/,https://hhd.mykkai.com/ja/pronounce/ffmpeg/
+groq,Groq,companies,/ɡrɑːk/,GROK,グロック,false,,https://hhd.mykkai.com/en/pronounce/groq/,https://hhd.mykkai.com/ja/pronounce/groq/
+hallucination,Hallucination,models,/həˌluːsɪˈneɪʃən/,huh-loo-suh-NAY-shun,ハルシネーション,false,,https://hhd.mykkai.com/en/pronounce/hallucination/,https://hhd.mykkai.com/ja/pronounce/hallucination/
+grafana,Grafana,infra,/ɡrəˈfɑːnə/,gruh-FAH-nuh,グラファナ,false,,https://hhd.mykkai.com/en/pronounce/grafana/,https://hhd.mykkai.com/ja/pronounce/grafana/
+iclr,ICLR,infra,/ˈaɪklɪər/,EYE-kleer,アイクリア,true,International Conference on Learning Representations,https://hhd.mykkai.com/en/pronounce/iclr/,https://hhd.mykkai.com/ja/pronounce/iclr/
+stochastic,Stochastic,models,/stəˈkæstɪk/,stuh-KAS-tik,ストキャスティック,false,,https://hhd.mykkai.com/en/pronounce/stochastic/,https://hhd.mykkai.com/ja/pronounce/stochastic/
+lovable,Lovable,agents,/ˈlʌvəbəl/,LUV-uh-bul,ラバブル,false,,https://hhd.mykkai.com/en/pronounce/lovable/,https://hhd.mykkai.com/ja/pronounce/lovable/
+idempotent,Idempotent,infra,/ˌaɪdəmˈpoʊtənt/,eye-dem-POH-tunt,アイデンポテント,false,,https://hhd.mykkai.com/en/pronounce/idempotent/,https://hhd.mykkai.com/ja/pronounce/idempotent/
+kling,Kling,models,/klɪŋ/,KLING,クリング,false,,https://hhd.mykkai.com/en/pronounce/kling/,https://hhd.mykkai.com/ja/pronounce/kling/
+vicuna,Vicuna,models,/vɪˈkuːnjə/,vih-KOON-yuh,ビクーニャ,false,,https://hhd.mykkai.com/en/pronounce/vicuna/,https://hhd.mykkai.com/ja/pronounce/vicuna/
+sam-altman,Sam Altman,companies,/sæm ˈɔːltmən/,SAM AWLT-mun,サム・アルトマン,false,,https://hhd.mykkai.com/en/pronounce/sam-altman/,https://hhd.mykkai.com/ja/pronounce/sam-altman/
+databricks,Databricks,companies,/ˈdeɪtəbrɪks/,DAY-tuh-briks,データブリックス,false,,https://hhd.mykkai.com/en/pronounce/databricks/,https://hhd.mykkai.com/ja/pronounce/databricks/
+satya-nadella,Satya Nadella,companies,/ˈsʌtjə nəˈdelə/,SUT-yuh nuh-DEL-uh,サティア・ナデラ,false,,https://hhd.mykkai.com/en/pronounce/satya-nadella/,https://hhd.mykkai.com/ja/pronounce/satya-nadella/
+kokoro,Kokoro,models,/koʊkoʊroʊ/,koh-koh-ROH,ココロ,false,,https://hhd.mykkai.com/en/pronounce/kokoro/,https://hhd.mykkai.com/ja/pronounce/kokoro/
+mamba,Mamba,models,/ˈmɑːmbə/,MAHM-buh,マンバ,false,,https://hhd.mykkai.com/en/pronounce/mamba/,https://hhd.mykkai.com/ja/pronounce/mamba/
+langchain,LangChain,agents,/ˈlæŋtʃeɪn/,LANG-chayn,ラングチェーン,false,,https://hhd.mykkai.com/en/pronounce/langchain/,https://hhd.mykkai.com/ja/pronounce/langchain/
+dall-e,DALL-E,models,/ˈdɑːli/,DAH-lee,ダリ,false,,https://hhd.mykkai.com/en/pronounce/dall-e/,https://hhd.mykkai.com/ja/pronounce/dall-e/
+replit,Replit,agents,/ˈreplɪt/,REP-lit,レプリット,false,,https://hhd.mykkai.com/en/pronounce/replit/,https://hhd.mykkai.com/ja/pronounce/replit/
+dify,Dify,agents,/ˈdiːfaɪ/,DEE-fye,ディファイ,false,,https://hhd.mykkai.com/en/pronounce/dify/,https://hhd.mykkai.com/ja/pronounce/dify/
+langgraph,LangGraph,agents,/ˈlæŋɡræf/,LANG-graf,ランググラフ,false,,https://hhd.mykkai.com/en/pronounce/langgraph/,https://hhd.mykkai.com/ja/pronounce/langgraph/
+cerebras,Cerebras,companies,/səˈriːbrəs/,suh-REE-brus,セレブラス,false,,https://hhd.mykkai.com/en/pronounce/cerebras/,https://hhd.mykkai.com/ja/pronounce/cerebras/
+agno,Agno,agents,/ˈæɡnoʊ/,AG-noh,アグノ,false,,https://hhd.mykkai.com/en/pronounce/agno/,https://hhd.mykkai.com/ja/pronounce/agno/
+llamaindex,LlamaIndex,agents,/ˈlɑːmə ˈɪndeks/,LAH-muh IN-deks,ラマインデックス,false,,https://hhd.mykkai.com/en/pronounce/llamaindex/,https://hhd.mykkai.com/ja/pronounce/llamaindex/
+tensorflow,TensorFlow,infra,/ˈtensərfloʊ/,TEN-ser-floh,テンサーフロー,false,,https://hhd.mykkai.com/en/pronounce/tensorflow/,https://hhd.mykkai.com/ja/pronounce/tensorflow/
+graphql,GraphQL,infra,/ˈɡræfkjuːˌel/,GRAF-kyoo-el,グラフキューエル,true,Graph Query Language,https://hhd.mykkai.com/en/pronounce/graphql/,https://hhd.mykkai.com/ja/pronounce/graphql/
+sundar-pichai,Sundar Pichai,companies,/ˈsʊndɑːr pɪˈtʃaɪ/,SOON-dar pih-CHYE,サンダー・ピチャイ,false,,https://hhd.mykkai.com/en/pronounce/sundar-pichai/,https://hhd.mykkai.com/ja/pronounce/sundar-pichai/
+unitree,Unitree,companies,/ˈjuːnɪtriː/,YOO-nih-tree,ユニツリー,false,,https://hhd.mykkai.com/en/pronounce/unitree/,https://hhd.mykkai.com/ja/pronounce/unitree/
+perceptron,Perceptron,models,/pərˈseptrɑːn/,per-SEP-tron,パーセプトロン,false,,https://hhd.mykkai.com/en/pronounce/perceptron/,https://hhd.mykkai.com/ja/pronounce/perceptron/
+mastra,Mastra,agents,/ˈmɑːstrə/,MAH-struh,マストラ,false,,https://hhd.mykkai.com/en/pronounce/mastra/,https://hhd.mykkai.com/ja/pronounce/mastra/
+pydantic,Pydantic,infra,/paɪˈdæntɪk/,pye-DAN-tik,パイダンティック,false,,https://hhd.mykkai.com/en/pronounce/pydantic/,https://hhd.mykkai.com/ja/pronounce/pydantic/
+seedream,Seedream,models,/ˈsiːdriːm/,SEE-dreem,シードリーム,false,,https://hhd.mykkai.com/en/pronounce/seedream/,https://hhd.mykkai.com/ja/pronounce/seedream/
+backpropagation,Backpropagation,models,/ˌbækprɑːpəˈɡeɪʃən/,bak-prop-uh-GAY-shun,バックプロパゲーション,false,,https://hhd.mykkai.com/en/pronounce/backpropagation/,https://hhd.mykkai.com/ja/pronounce/backpropagation/
+quantization,Quantization,models,/ˌkwɑːntəˈzeɪʃən/,kwon-tuh-ZAY-shun,クォンタイゼーション,false,,https://hhd.mykkai.com/en/pronounce/quantization/,https://hhd.mykkai.com/ja/pronounce/quantization/
+jacobian,Jacobian,models,/dʒəˈkoʊbiən/,juh-KOH-bee-un,ヤコビアン,false,,https://hhd.mykkai.com/en/pronounce/jacobian/,https://hhd.mykkai.com/ja/pronounce/jacobian/
+mnist,MNIST,infra,/ˈem nɪst/,EM-nist,エムニスト,true,Modified National Institute of Standards and Technology,https://hhd.mykkai.com/en/pronounce/mnist/,https://hhd.mykkai.com/ja/pronounce/mnist/
+yann-lecun,Yann LeCun,companies,/jæn ləˈkʌn/,YAHN luh-KUN,ヤン・ルカン,false,,https://hhd.mykkai.com/en/pronounce/yann-lecun/,https://hhd.mykkai.com/ja/pronounce/yann-lecun/
+zephyr,Zephyr,models,/ˈzefər/,ZEF-er,ゼファー,false,,https://hhd.mykkai.com/en/pronounce/zephyr/,https://hhd.mykkai.com/ja/pronounce/zephyr/
+genspark,Genspark,companies,/ˈdʒenspɑːrk/,JEN-spark,ジェンスパーク,false,,https://hhd.mykkai.com/en/pronounce/genspark/,https://hhd.mykkai.com/ja/pronounce/genspark/
+ilya-sutskever,Ilya Sutskever,companies,/ˈɪljə ˈsʊtskəvər/,IL-yuh SOOT-skeh-ver,イリヤ・サツキヴァー,false,,https://hhd.mykkai.com/en/pronounce/ilya-sutskever/,https://hhd.mykkai.com/ja/pronounce/ilya-sutskever/
+swiglu,SwiGLU,models,/ˈswɪɡluː/,SWIG-loo,スウィグルー,true,Swish-Gated Linear Unit,https://hhd.mykkai.com/en/pronounce/swiglu/,https://hhd.mykkai.com/ja/pronounce/swiglu/
+alpaca,Alpaca,models,/ælˈpækə/,al-PAK-uh,アルパカ,false,,https://hhd.mykkai.com/en/pronounce/alpaca/,https://hhd.mykkai.com/ja/pronounce/alpaca/
+rubin,Rubin,infra,/ˈruːbɪn/,ROO-bin,ルービン,false,,https://hhd.mykkai.com/en/pronounce/rubin/,https://hhd.mykkai.com/ja/pronounce/rubin/
+puppeteer,Puppeteer,agents,/ˌpʌpɪˈtɪr/,pup-ih-TEER,パペティア,false,,https://hhd.mykkai.com/en/pronounce/puppeteer/,https://hhd.mykkai.com/ja/pronounce/puppeteer/
+opentelemetry,OpenTelemetry,infra,/ˌoʊpən təˈlemətri/,OH-pun tuh-LEM-uh-tree,オープンテレメトリ,false,,https://hhd.mykkai.com/en/pronounce/opentelemetry/,https://hhd.mykkai.com/ja/pronounce/opentelemetry/
+duolingo,Duolingo,companies,/ˌduːoʊˈlɪŋɡoʊ/,doo-oh-LING-goh,デュオリンゴ,false,,https://hhd.mykkai.com/en/pronounce/duolingo/,https://hhd.mykkai.com/ja/pronounce/duolingo/
+tauri,Tauri,infra,/ˈtaʊri/,TOW-ree,タウリ,false,,https://hhd.mykkai.com/en/pronounce/tauri/,https://hhd.mykkai.com/ja/pronounce/tauri/
+ieee,IEEE,infra,/aɪ ˈtrɪpəl iː/,eye-TRIP-ul-ee,アイトリプルイー,true,Institute of Electrical and Electronics Engineers,https://hhd.mykkai.com/en/pronounce/ieee/,https://hhd.mykkai.com/ja/pronounce/ieee/
+genie,Genie,models,/ˈdʒiːni/,JEE-nee,ジーニー,false,,https://hhd.mykkai.com/en/pronounce/genie/,https://hhd.mykkai.com/ja/pronounce/genie/
+felo,Felo,agents,/ˈfeloʊ/,FEL-oh,フェロ,false,,https://hhd.mykkai.com/en/pronounce/felo/,https://hhd.mykkai.com/ja/pronounce/felo/
+gamma,Gamma,companies,/ˈɡæmə/,GAM-uh,ガンマ,false,,https://hhd.mykkai.com/en/pronounce/gamma/,https://hhd.mykkai.com/ja/pronounce/gamma/
+sigmoid,Sigmoid,models,/ˈsɪɡmɔɪd/,SIG-moyd,シグモイド,false,,https://hhd.mykkai.com/en/pronounce/sigmoid/,https://hhd.mykkai.com/ja/pronounce/sigmoid/
+jax,JAX,infra,/dʒæks/,JAKS,ジャックス,false,,https://hhd.mykkai.com/en/pronounce/jax/,https://hhd.mykkai.com/ja/pronounce/jax/
+tavily,Tavily,agents,/ˈtævɪli/,TAV-ih-lee,タビリ,false,,https://hhd.mykkai.com/en/pronounce/tavily/,https://hhd.mykkai.com/ja/pronounce/tavily/
+kafka,Kafka,infra,/ˈkɑːfkə/,KAHF-kuh,カフカ,false,,https://hhd.mykkai.com/en/pronounce/kafka/,https://hhd.mykkai.com/ja/pronounce/kafka/
+moe,MoE,models,/ˌem oʊ ˈiː/,em-oh-EE,エム・オー・イー,true,Mixture of Experts,https://hhd.mykkai.com/en/pronounce/moe/,https://hhd.mykkai.com/ja/pronounce/moe/
+eigenvalue,Eigenvalue,models,/ˈaɪɡənˌvæljuː/,EYE-gun-val-yoo,アイゲンバリュー,false,,https://hhd.mykkai.com/en/pronounce/eigenvalue/,https://hhd.mykkai.com/ja/pronounce/eigenvalue/
+bert,BERT,models,/bɜːrt/,BURT,バート,true,Bidirectional Encoder Representations from Transformers,https://hhd.mykkai.com/en/pronounce/bert/,https://hhd.mykkai.com/ja/pronounce/bert/
+inferentia,Inferentia,infra,/ˌɪnfəˈrenʃə/,in-fuh-REN-shuh,インファレンシア,false,,https://hhd.mykkai.com/en/pronounce/inferentia/,https://hhd.mykkai.com/ja/pronounce/inferentia/
+entropy,Entropy,models,/ˈentrəpi/,EN-truh-pee,エントロピー,false,,https://hhd.mykkai.com/en/pronounce/entropy/,https://hhd.mykkai.com/ja/pronounce/entropy/
+weaviate,Weaviate,infra,/ˈwiːvieɪt/,WEE-vee-ayt,ウィーヴィエイト,false,,https://hhd.mykkai.com/en/pronounce/weaviate/,https://hhd.mykkai.com/ja/pronounce/weaviate/
+logits,Logits,models,/ˈloʊdʒɪts/,LOH-jits,ロジット,false,,https://hhd.mykkai.com/en/pronounce/logits/,https://hhd.mykkai.com/ja/pronounce/logits/
+yoshua-bengio,Yoshua Bengio,companies,/ˈjoʊʃuə ˈbendʒioʊ/,YOH-shoo-uh BEN-jee-oh,ヨシュア・ベンジオ,false,,https://hhd.mykkai.com/en/pronounce/yoshua-bengio/,https://hhd.mykkai.com/ja/pronounce/yoshua-bengio/
+playwright,Playwright,agents,/ˈpleɪraɪt/,PLAY-ryte,プレイライト,false,,https://hhd.mykkai.com/en/pronounce/playwright/,https://hhd.mykkai.com/ja/pronounce/playwright/
+pinecone,Pinecone,infra,/ˈpaɪnkoʊn/,PYNE-kohn,パインコーン,false,,https://hhd.mykkai.com/en/pronounce/pinecone/,https://hhd.mykkai.com/ja/pronounce/pinecone/
+roberta,RoBERTa,models,/roʊˈbɜːrtə/,roh-BUR-tuh,ロベルタ,true,Robustly Optimized BERT Pretraining Approach,https://hhd.mykkai.com/en/pronounce/roberta/,https://hhd.mykkai.com/ja/pronounce/roberta/
+ijcai,IJCAI,infra,/ˈɪdʒkaɪ/,IJ-kye,イジカイ,true,International Joint Conference on Artificial Intelligence,https://hhd.mykkai.com/en/pronounce/ijcai/,https://hhd.mykkai.com/ja/pronounce/ijcai/
+elasticsearch,Elasticsearch,infra,/ɪˈlæstɪk sɜːrtʃ/,ih-LAS-tik-surch,エラスティックサーチ,false,,https://hhd.mykkai.com/en/pronounce/elasticsearch/,https://hhd.mykkai.com/ja/pronounce/elasticsearch/
+github-copilot,GitHub Copilot,agents,/ˈɡɪthʌb ˈkoʊpaɪlət/,GIT-hub KOH-pye-lut,ギットハブ・コパイロット,false,,https://hhd.mykkai.com/en/pronounce/github-copilot/,https://hhd.mykkai.com/ja/pronounce/github-copilot/
+diffusion,Diffusion,models,/dɪˈfjuːʒən/,dih-FYOO-zhun,ディフュージョン,false,,https://hhd.mykkai.com/en/pronounce/diffusion/,https://hhd.mykkai.com/ja/pronounce/diffusion/
+anaconda,Anaconda,infra,/ˌænəˈkɑːndə/,an-uh-KON-duh,アナコンダ,false,,https://hhd.mykkai.com/en/pronounce/anaconda/,https://hhd.mykkai.com/ja/pronounce/anaconda/
+cowos,CoWoS,infra,/ˈkoʊwɑːs/,KOH-wos,コウォス,true,Chip-on-Wafer-on-Substrate,https://hhd.mykkai.com/en/pronounce/cowos/,https://hhd.mykkai.com/ja/pronounce/cowos/
+markov,Markov,models,/ˈmɑːrkɒf/,MAR-kof,マルコフ,false,,https://hhd.mykkai.com/en/pronounce/markov/,https://hhd.mykkai.com/ja/pronounce/markov/
+francois-chollet,François Chollet,companies,/frɑːnˈswɑː ʃɒˈleɪ/,frahn-SWAH shoh-LAY,フランソワ・ショレ,false,,https://hhd.mykkai.com/en/pronounce/francois-chollet/,https://hhd.mykkai.com/ja/pronounce/francois-chollet/
+pika,Pika,models,/ˈpaɪkə/,PYE-kuh,ピカ,false,,https://hhd.mykkai.com/en/pronounce/pika/,https://hhd.mykkai.com/ja/pronounce/pika/
+devin,Devin,agents,/ˈdevɪn/,DEV-in,デヴィン,false,,https://hhd.mykkai.com/en/pronounce/devin/,https://hhd.mykkai.com/ja/pronounce/devin/
+transformer,Transformer,models,/trænsˈfɔːrmər/,trans-FOR-mer,トランスフォーマー,false,,https://hhd.mykkai.com/en/pronounce/transformer/,https://hhd.mykkai.com/ja/pronounce/transformer/
+aider,Aider,agents,/ˈeɪdər/,AY-der,エイダー,false,,https://hhd.mykkai.com/en/pronounce/aider/,https://hhd.mykkai.com/ja/pronounce/aider/
+sycophancy,Sycophancy,models,/ˈsɪkəfənsi/,SIK-uh-fun-see,シコファンシー,false,,https://hhd.mykkai.com/en/pronounce/sycophancy/,https://hhd.mykkai.com/ja/pronounce/sycophancy/
+qualcomm,Qualcomm,companies,/ˈkwɑːlkɑːm/,KWAHL-kom,クアルコム,false,,https://hhd.mykkai.com/en/pronounce/qualcomm/,https://hhd.mykkai.com/ja/pronounce/qualcomm/
+gelu,GELU,models,/ˈdʒeluː/,JEL-oo,ジェルー,true,Gaussian Error Linear Unit,https://hhd.mykkai.com/en/pronounce/gelu/,https://hhd.mykkai.com/ja/pronounce/gelu/
+synthesia,Synthesia,companies,/sɪnˈθiːʒə/,sin-THEE-zhuh,シンセシア,false,,https://hhd.mykkai.com/en/pronounce/synthesia/,https://hhd.mykkai.com/ja/pronounce/synthesia/
+browser-use,Browser Use,agents,/ˈbraʊzər juːs/,BROW-zer yoos,ブラウザ・ユース,false,,https://hhd.mykkai.com/en/pronounce/browser-use/,https://hhd.mykkai.com/ja/pronounce/browser-use/
+chroma,Chroma,infra,/ˈkroʊmə/,KROH-muh,クロマ,false,,https://hhd.mykkai.com/en/pronounce/chroma/,https://hhd.mykkai.com/ja/pronounce/chroma/
+waymo,Waymo,companies,/ˈweɪmoʊ/,WAY-moh,ウェイモ,false,,https://hhd.mykkai.com/en/pronounce/waymo/,https://hhd.mykkai.com/ja/pronounce/waymo/
+a2a,A2A,agents,/ˌeɪ tuː ˈeɪ/,ay-too-AY,エー・トゥー・エー,true,Agent2Agent Protocol,https://hhd.mykkai.com/en/pronounce/a2a/,https://hhd.mykkai.com/ja/pronounce/a2a/
+gradio,Gradio,infra,/ˈɡreɪdioʊ/,GRAY-dee-oh,グラディオ,false,,https://hhd.mykkai.com/en/pronounce/gradio/,https://hhd.mykkai.com/ja/pronounce/gradio/
+netlify,Netlify,companies,/ˈnetlɪfaɪ/,NET-lih-fye,ネットリファイ,false,,https://hhd.mykkai.com/en/pronounce/netlify/,https://hhd.mykkai.com/ja/pronounce/netlify/
+magnific,Magnific,agents,/mæɡˈnɪfɪk/,mag-NIF-ik,マグニフィック,false,,https://hhd.mykkai.com/en/pronounce/magnific/,https://hhd.mykkai.com/ja/pronounce/magnific/
+kimi,Kimi,models,/ˈkiːmi/,KEE-mee,キミ,false,,https://hhd.mykkai.com/en/pronounce/kimi/,https://hhd.mykkai.com/ja/pronounce/kimi/
+throughput,Throughput,infra,/ˈθruːpʊt/,THROO-put,スループット,false,,https://hhd.mykkai.com/en/pronounce/throughput/,https://hhd.mykkai.com/ja/pronounce/throughput/
+svelte,Svelte,infra,/svelt/,SVELT,スヴェルト,false,,https://hhd.mykkai.com/en/pronounce/svelte/,https://hhd.mykkai.com/ja/pronounce/svelte/
+tailwind,Tailwind,infra,/ˈteɪlwɪnd/,TAYL-wind,テイルウィンド,false,,https://hhd.mykkai.com/en/pronounce/tailwind/,https://hhd.mykkai.com/ja/pronounce/tailwind/
+asml,ASML,companies,/ˌeɪ es em ˈel/,ay-es-em-EL,エーエスエムエル,true,Advanced Semiconductor Materials Lithography,https://hhd.mykkai.com/en/pronounce/asml/,https://hhd.mykkai.com/ja/pronounce/asml/
+fine-tuning,Fine-tuning,models,/ˈfaɪn ˌtuːnɪŋ/,FINE-too-ning,ファインチューニング,false,,https://hhd.mykkai.com/en/pronounce/fine-tuning/,https://hhd.mykkai.com/ja/pronounce/fine-tuning/
+poe,Poe,companies,/poʊ/,POH,ポー,true,Platform for Open Exploration,https://hhd.mykkai.com/en/pronounce/poe/,https://hhd.mykkai.com/ja/pronounce/poe/
+cohere,Cohere,companies,/koʊˈhɪər/,koh-HEER,コヒア,false,,https://hhd.mykkai.com/en/pronounce/cohere/,https://hhd.mykkai.com/ja/pronounce/cohere/
+pythia,Pythia,models,/ˈpɪθiə/,PITH-ee-uh,ピュティア,false,,https://hhd.mykkai.com/en/pronounce/pythia/,https://hhd.mykkai.com/ja/pronounce/pythia/
+civitai,Civitai,agents,/ˈsɪvɪt eɪ aɪ/,SIV-it-ay-eye,シビットエーアイ,false,,https://hhd.mykkai.com/en/pronounce/civitai/,https://hhd.mykkai.com/ja/pronounce/civitai/
+guillermo-rauch,Guillermo Rauch,companies,/ɡiːˈjermoʊ raʊx/,gee-YER-moh rowkh,ギレルモ・ラウシュ,false,,https://hhd.mykkai.com/en/pronounce/guillermo-rauch/,https://hhd.mykkai.com/ja/pronounce/guillermo-rauch/
+kyutai,Kyutai,companies,/kjuːtaɪ/,KYOO-tye,キュウタイ,false,,https://hhd.mykkai.com/en/pronounce/kyutai/,https://hhd.mykkai.com/ja/pronounce/kyutai/
+noam-shazeer,Noam Shazeer,companies,/noʊm ʃəˈzɪr/,NOHM shuh-ZEER,ノーム・シャジアー,false,,https://hhd.mykkai.com/en/pronounce/noam-shazeer/,https://hhd.mykkai.com/ja/pronounce/noam-shazeer/
+nous-research,Nous Research,companies,/nuːs rɪˈsɜːrtʃ/,NOOS rih-SURCH,ヌース・リサーチ,false,,https://hhd.mykkai.com/en/pronounce/nous-research/,https://hhd.mykkai.com/ja/pronounce/nous-research/
+alphago,AlphaGo,models,/ˈælfəɡoʊ/,AL-fuh-goh,アルファ碁,false,,https://hhd.mykkai.com/en/pronounce/alphago/,https://hhd.mykkai.com/ja/pronounce/alphago/
+hailuo,Hailuo,models,/haɪˈlwɔː/,hye-LWOH,ハイルオ,false,,https://hhd.mykkai.com/en/pronounce/hailuo/,https://hhd.mykkai.com/ja/pronounce/hailuo/
+verl,verl,infra,/vɜːrl/,VURL,ヴァール,true,Volcano Engine Reinforcement Learning,https://hhd.mykkai.com/en/pronounce/verl/,https://hhd.mykkai.com/ja/pronounce/verl/
+v0,v0,agents,/ˌviː ˈzɪəroʊ/,vee-ZEER-oh,ブイ・ゼロ,false,,https://hhd.mykkai.com/en/pronounce/v0/,https://hhd.mykkai.com/ja/pronounce/v0/
+imagen,Imagen,models,/ˈɪmədʒen/,IM-uh-jen,イマジェン,false,,https://hhd.mykkai.com/en/pronounce/imagen/,https://hhd.mykkai.com/ja/pronounce/imagen/
+embedding,Embedding,models,/ɪmˈbedɪŋ/,im-BED-ing,エンベディング,false,,https://hhd.mykkai.com/en/pronounce/embedding/,https://hhd.mykkai.com/ja/pronounce/embedding/
+zapier,Zapier,agents,/ˈzæpiər/,ZAP-ee-er,ザピアー,false,,https://hhd.mykkai.com/en/pronounce/zapier/,https://hhd.mykkai.com/ja/pronounce/zapier/
+geoffrey-hinton,Geoffrey Hinton,companies,/ˈdʒefri ˈhɪntən/,JEF-ree HIN-tun,ジェフリー・ヒントン,false,,https://hhd.mykkai.com/en/pronounce/geoffrey-hinton/,https://hhd.mykkai.com/ja/pronounce/geoffrey-hinton/
+mira-murati,Mira Murati,companies,/ˈmiːrə mʊˈrɑːti/,MEE-ruh moo-RAH-tee,ミラ・ムラティ,false,,https://hhd.mykkai.com/en/pronounce/mira-murati/,https://hhd.mykkai.com/ja/pronounce/mira-murati/
+blackwell,Blackwell,infra,/ˈblækwel/,BLAK-wel,ブラックウェル,false,,https://hhd.mykkai.com/en/pronounce/blackwell/,https://hhd.mykkai.com/ja/pronounce/blackwell/
+vapi,Vapi,agents,/ˈvɑːpi/,VAH-pee,ヴァピ,false,,https://hhd.mykkai.com/en/pronounce/vapi/,https://hhd.mykkai.com/ja/pronounce/vapi/
+heygen,HeyGen,companies,/ˈheɪdʒen/,HAY-jen,ヘイジェン,false,,https://hhd.mykkai.com/en/pronounce/heygen/,https://hhd.mykkai.com/ja/pronounce/heygen/
+stagehand,Stagehand,agents,/ˈsteɪdʒhænd/,STAYJ-hand,ステージハンド,false,,https://hhd.mykkai.com/en/pronounce/stagehand/,https://hhd.mykkai.com/ja/pronounce/stagehand/
+gaussian-splatting,Gaussian Splatting,models,/ˈɡaʊsiən ˈsplætɪŋ/,GOW-see-un SPLAT-ing,ガウシアン・スプラッティング,false,,https://hhd.mykkai.com/en/pronounce/gaussian-splatting/,https://hhd.mykkai.com/ja/pronounce/gaussian-splatting/
+prisma,Prisma,infra,/ˈprɪzmə/,PRIZ-muh,プリズマ,false,,https://hhd.mykkai.com/en/pronounce/prisma/,https://hhd.mykkai.com/ja/pronounce/prisma/
+baseten,Baseten,companies,/ˌbeɪsˈten/,bayss-TEN,ベーステン,false,,https://hhd.mykkai.com/en/pronounce/baseten/,https://hhd.mykkai.com/ja/pronounce/baseten/
+diffusers,Diffusers,infra,/dɪˈfjuːzərz/,dih-FYOO-zerz,ディフューザーズ,false,,https://hhd.mykkai.com/en/pronounce/diffusers/,https://hhd.mykkai.com/ja/pronounce/diffusers/
+dinov2,DINOv2,models,/ˈdaɪnoʊ viː tuː/,DYE-noh vee-TOO,ダイノ・ブイツー,true,Self-Distillation with No Labels v2,https://hhd.mykkai.com/en/pronounce/dinov2/,https://hhd.mykkai.com/ja/pronounce/dinov2/
+fal-ai,Fal.ai,companies,/fæl dɑːt ˌeɪ ˈaɪ/,fal dot ay-EYE,ファル・ドット・エーアイ,false,,https://hhd.mykkai.com/en/pronounce/fal-ai/,https://hhd.mykkai.com/ja/pronounce/fal-ai/
+llama-cpp,llama.cpp,infra,/ˈlɑːmə dɑːt ˌsiː piː ˈpiː/,LAH-muh dot see-pee-PEE,ラマ・ドット・シーピーピー,false,,https://hhd.mykkai.com/en/pronounce/llama-cpp/,https://hhd.mykkai.com/ja/pronounce/llama-cpp/
+mem0,Mem0,agents,/ˈmem ˈzɪəroʊ/,MEM zeer-oh,メム・ゼロ,false,,https://hhd.mykkai.com/en/pronounce/mem0/,https://hhd.mykkai.com/ja/pronounce/mem0/
+mustafa-suleyman,Mustafa Suleyman,companies,/mʊˈstɑːfə ˈsuːleɪmɑːn/,moo-STAH-fuh SOO-lay-mahn,ムスタファ・スレイマン,false,,https://hhd.mykkai.com/en/pronounce/mustafa-suleyman/,https://hhd.mykkai.com/ja/pronounce/mustafa-suleyman/
+siggraph,SIGGRAPH,infra,/ˈsɪɡræf/,SIG-raf,シーグラフ,true,Special Interest Group on Computer Graphics and Interactive Techniques,https://hhd.mykkai.com/en/pronounce/siggraph/,https://hhd.mykkai.com/ja/pronounce/siggraph/
+claude-mythos,Claude Mythos,models,/klɔːd ˈmɪθɒs/,KLAWD MITH-oss,クロード・ミソス,false,,https://hhd.mykkai.com/en/pronounce/claude-mythos/,https://hhd.mykkai.com/ja/pronounce/claude-mythos/
+claude-duet,Claude Duet,agents,/klɔːd duːˈɛt/,KLAWD doo-ET,クロード・デュエット,false,,https://hhd.mykkai.com/en/pronounce/claude-duet/,https://hhd.mykkai.com/ja/pronounce/claude-duet/
+coreweave,CoreWeave,companies,/ˈkɔːrwiːv/,KOR-weev,コアウィーブ,false,,https://hhd.mykkai.com/en/pronounce/coreweave/,https://hhd.mykkai.com/ja/pronounce/coreweave/
+granola,Granola,agents,/ɡrəˈnoʊlə/,gruh-NOH-luh,グラノーラ,false,,https://hhd.mykkai.com/en/pronounce/granola/,https://hhd.mykkai.com/ja/pronounce/granola/
+neutrino,Neutrino,models,/nuːˈtriːnoʊ/,noo-TREE-noh,ニュートリノ,false,,https://hhd.mykkai.com/en/pronounce/neutrino/,https://hhd.mykkai.com/ja/pronounce/neutrino/
+claude-fable,Claude Fable,models,/klɔːd ˈfeɪbəl/,KLAWD FAY-bul,クロード・フェイブル,false,,https://hhd.mykkai.com/en/pronounce/claude-fable/,https://hhd.mykkai.com/ja/pronounce/claude-fable/
+anysphere,Anysphere,companies,/ˈɛnisfɪər/,EN-ee-sfeer,エニスフィア,false,,https://hhd.mykkai.com/en/pronounce/anysphere/,https://hhd.mykkai.com/ja/pronounce/anysphere/
+orpheus,Orpheus,models,/ˈɔːrfiəs/,OR-fee-us,オルフェウス,false,,https://hhd.mykkai.com/en/pronounce/orpheus/,https://hhd.mykkai.com/ja/pronounce/orpheus/
+krea,Krea,companies,/ˈkriːə/,KREE-uh,クレア,false,,https://hhd.mykkai.com/en/pronounce/krea/,https://hhd.mykkai.com/ja/pronounce/krea/
+windsurf,Windsurf,agents,/ˈwɪndsɜːrf/,WIND-surf,ウインドサーフ,false,,https://hhd.mykkai.com/en/pronounce/windsurf/,https://hhd.mykkai.com/ja/pronounce/windsurf/
+daytona,Daytona,infra,/deɪˈtoʊnə/,day-TOH-nuh,デイトナ,false,,https://hhd.mykkai.com/en/pronounce/daytona/,https://hhd.mykkai.com/ja/pronounce/daytona/
+etched,Etched,infra,/ɛtʃt/,ECHT,エッチド,false,,https://hhd.mykkai.com/en/pronounce/etched/,https://hhd.mykkai.com/ja/pronounce/etched/
+openai-voyager,OpenAI Voyager,models,/ˌoʊpən eɪˈaɪ ˈvɔɪɪdʒər/,OH-pun ay-EYE VOY-ij-er,オープンエーアイ・ボイジャー,false,,https://hhd.mykkai.com/en/pronounce/openai-voyager/,https://hhd.mykkai.com/ja/pronounce/openai-voyager/
+udio,Udio,models,/ˈjuːdioʊ/,YOO-dee-oh,ユーディオ,false,,https://hhd.mykkai.com/en/pronounce/udio/,https://hhd.mykkai.com/ja/pronounce/udio/
+recursive,Recursive,infra,/rɪˈkɜːrsɪv/,rih-KUR-siv,リカーシブ,false,,https://hhd.mykkai.com/en/pronounce/recursive/,https://hhd.mykkai.com/ja/pronounce/recursive/
+subq-savant,SubQ Savant,infra,/sʌb kjuː səˈvɑːnt/,sub-KYOO suh-VAHNT,サブキュー・サヴァント,false,,https://hhd.mykkai.com/en/pronounce/subq-savant/,https://hhd.mykkai.com/ja/pronounce/subq-savant/
+tenstorrent,Tenstorrent,infra,/ˈtɛnstɔːrənt/,TEN-stor-unt,テンストレント,false,,https://hhd.mykkai.com/en/pronounce/tenstorrent/,https://hhd.mykkai.com/ja/pronounce/tenstorrent/
+rattle,Rattle,infra,/ˈrætəl/,RAT-ul,ラトル,false,,https://hhd.mykkai.com/en/pronounce/rattle/,https://hhd.mykkai.com/ja/pronounce/rattle/
+gvisor,gVisor,infra,/dʒiː ˈvaɪzər/,jee-VYE-zer,ジーバイザー,false,,https://hhd.mykkai.com/en/pronounce/gvisor/,https://hhd.mykkai.com/ja/pronounce/gvisor/
+garak,Garak,infra,/ˈɡærək/,GAIR-uk,ガラク,false,,https://hhd.mykkai.com/en/pronounce/garak/,https://hhd.mykkai.com/ja/pronounce/garak/
+crewai,CrewAI,agents,/kruː eɪˈaɪ/,kroo ay-EYE,クルーエーアイ,false,,https://hhd.mykkai.com/en/pronounce/crewai/,https://hhd.mykkai.com/ja/pronounce/crewai/
+cartesia,Cartesia,companies,/kɑːrˈtiːʒə/,kar-TEE-zhuh,カルテシア,false,,https://hhd.mykkai.com/en/pronounce/cartesia/,https://hhd.mykkai.com/ja/pronounce/cartesia/
+boris-cherny,Boris Cherny,companies,/ˈbɔːrɪs ˈtʃɜːrni/,BOR-is CHUR-nee,ボリス・チェルニー,false,,https://hhd.mykkai.com/en/pronounce/boris-cherny/,https://hhd.mykkai.com/ja/pronounce/boris-cherny/
+arthur-mensch,Arthur Mensch,companies,/ˈɑːrθər mɛnʃ/,AR-ther mensh,アルチュール・メンシュ,false,,https://hhd.mykkai.com/en/pronounce/arthur-mensch/,https://hhd.mykkai.com/ja/pronounce/arthur-mensch/
+zyphra,Zyphra,companies,/ˈzaɪfrə/,ZYE-fruh,ザイフラ,false,,https://hhd.mykkai.com/en/pronounce/zyphra/,https://hhd.mykkai.com/ja/pronounce/zyphra/
+azure,Azure,companies,/ˈæʒər/,AZH-er,アジュール,false,,https://hhd.mykkai.com/en/pronounce/azure/,https://hhd.mykkai.com/ja/pronounce/azure/
+sql,SQL,infra,/ˈsiːkwəl/,SEE-kwul,シークエル,true,Structured Query Language,https://hhd.mykkai.com/en/pronounce/sql/,https://hhd.mykkai.com/ja/pronounce/sql/
+notion,Notion,agents,/ˈnoʊʃən/,NOH-shun,ノーション,false,,https://hhd.mykkai.com/en/pronounce/notion/,https://hhd.mykkai.com/ja/pronounce/notion/
+tableau,Tableau,agents,/tæˈbloʊ/,tab-LOH,タブロー,false,,https://hhd.mykkai.com/en/pronounce/tableau/,https://hhd.mykkai.com/ja/pronounce/tableau/
+cache,Cache,infra,/kæʃ/,KASH,キャッシュ,false,,https://hhd.mykkai.com/en/pronounce/cache/,https://hhd.mykkai.com/ja/pronounce/cache/
+ascii,ASCII,infra,/ˈæski/,AS-kee,アスキー,true,American Standard Code for Information Interchange,https://hhd.mykkai.com/en/pronounce/ascii/,https://hhd.mykkai.com/ja/pronounce/ascii/
+capcut,CapCut,companies,/ˈkæpkʌt/,KAP-kut,キャップカット,false,,https://hhd.mykkai.com/en/pronounce/capcut/,https://hhd.mykkai.com/ja/pronounce/capcut/
+saas,SaaS,companies,/sæs/,SASS,サース,true,Software as a Service,https://hhd.mykkai.com/en/pronounce/saas/,https://hhd.mykkai.com/ja/pronounce/saas/
+poisson,Poisson,infra,/pwɑːˈsɒn/,pwah-SAWN,ポアソン,false,,https://hhd.mykkai.com/en/pronounce/poisson/,https://hhd.mykkai.com/ja/pronounce/poisson/
+godot,Godot,infra,/ɡəˈdoʊ/,guh-DOH,ゴドー,false,,https://hhd.mykkai.com/en/pronounce/godot/,https://hhd.mykkai.com/ja/pronounce/godot/
+ngrok,Ngrok,infra,/ɛnˈɡrɑːk/,en-GROK,エングロック,false,,https://hhd.mykkai.com/en/pronounce/ngrok/,https://hhd.mykkai.com/ja/pronounce/ngrok/
+tanh,Tanh,models,/tæntʃ/,TANCH,タンチ,true,Hyperbolic Tangent,https://hhd.mykkai.com/en/pronounce/tanh/,https://hhd.mykkai.com/ja/pronounce/tanh/
+xgboost,XGBoost,models,/ˌɛksdʒiːˈbuːst/,eks-jee-BOOST,エックスジーブースト,true,eXtreme Gradient Boosting,https://hhd.mykkai.com/en/pronounce/xgboost/,https://hhd.mykkai.com/ja/pronounce/xgboost/
+kubectl,Kubectl,infra,/ˌkjuːbkənˈtroʊl/,kyoob-kuhn-TROL,キューブコントロール,true,Kubernetes Control,https://hhd.mykkai.com/en/pronounce/kubectl/,https://hhd.mykkai.com/ja/pronounce/kubectl/
+shadcn,Shadcn,infra,/ʃæd siːˈɛn/,shad-see-EN,シャッド・シー・エヌ,false,,https://hhd.mykkai.com/en/pronounce/shadcn/,https://hhd.mykkai.com/ja/pronounce/shadcn/
+pypi,PyPI,infra,/ˈpaɪpiːaɪ/,PYE-pee-eye,パイピーアイ,true,Python Package Index,https://hhd.mykkai.com/en/pronounce/pypi/,https://hhd.mykkai.com/ja/pronounce/pypi/
+euler,Euler,infra,/ˈɔɪlər/,OY-ler,オイラー,false,,https://hhd.mykkai.com/en/pronounce/euler/,https://hhd.mykkai.com/ja/pronounce/euler/
+figma,Figma,agents,/ˈfɪɡmə/,FIG-muh,フィグマ,false,,https://hhd.mykkai.com/en/pronounce/figma/,https://hhd.mykkai.com/ja/pronounce/figma/
+demis-hassabis,Demis Hassabis,companies,/ˈdɛmɪs hɑːˈsɑːbɪs/,DEM-is hah-SAH-bis,デミス・ハサビス,false,,https://hhd.mykkai.com/en/pronounce/demis-hassabis/,https://hhd.mykkai.com/ja/pronounce/demis-hassabis/
+ubuntu,Ubuntu,infra,/uːˈbʊntuː/,oo-BOON-too,ウブントゥ,false,,https://hhd.mykkai.com/en/pronounce/ubuntu/,https://hhd.mykkai.com/ja/pronounce/ubuntu/
+axios,Axios,infra,/ˈæksioʊs/,AK-see-ohs,アクシオス,false,,https://hhd.mykkai.com/en/pronounce/axios/,https://hhd.mykkai.com/ja/pronounce/axios/
+jira,Jira,agents,/ˈdʒɪərə/,JEER-uh,ジラ,false,,https://hhd.mykkai.com/en/pronounce/jira/,https://hhd.mykkai.com/ja/pronounce/jira/
+procreate,Procreate,companies,/ˈproʊkrieɪt/,PROH-kree-ayt,プロクリエイト,false,,https://hhd.mykkai.com/en/pronounce/procreate/,https://hhd.mykkai.com/ja/pronounce/procreate/
+django,Django,infra,/ˈdʒæŋɡoʊ/,JANG-goh,ジャンゴ,false,,https://hhd.mykkai.com/en/pronounce/django/,https://hhd.mykkai.com/ja/pronounce/django/
+zustand,Zustand,infra,/ˈzuːstænd/,ZOO-stand,ズースタンド,false,,https://hhd.mykkai.com/en/pronounce/zustand/,https://hhd.mykkai.com/ja/pronounce/zustand/
+terraform,Terraform,infra,/ˈtɛrəfɔːrm/,TER-uh-form,テラフォーム,false,,https://hhd.mykkai.com/en/pronounce/terraform/,https://hhd.mykkai.com/ja/pronounce/terraform/
+uvicorn,Uvicorn,infra,/ˈjuːvɪkɔːrn/,YOO-vih-korn,ユビコーン,false,,https://hhd.mykkai.com/en/pronounce/uvicorn/,https://hhd.mykkai.com/ja/pronounce/uvicorn/
+zotero,Zotero,infra,/zoʊˈtɛroʊ/,zoh-TER-oh,ゾテロ,false,,https://hhd.mykkai.com/en/pronounce/zotero/,https://hhd.mykkai.com/ja/pronounce/zotero/
+pixverse,PixVerse,models,/ˈpɪksvɜːrs/,PIKS-vurs,ピクスバース,false,,https://hhd.mykkai.com/en/pronounce/pixverse/,https://hhd.mykkai.com/ja/pronounce/pixverse/
+t-sne,t-SNE,infra,/tiː ˈsniː/,tee-SNEE,ティースニー,true,t-Distributed Stochastic Neighbor Embedding,https://hhd.mykkai.com/en/pronounce/t-sne/,https://hhd.mykkai.com/ja/pronounce/t-sne/
+dirichlet,Dirichlet,infra,/ˌdɪrɪˈʃleɪ/,deer-ih-SHLAY,ディリクレ,false,,https://hhd.mykkai.com/en/pronounce/dirichlet/,https://hhd.mykkai.com/ja/pronounce/dirichlet/
+anduril,Anduril,companies,/ˈændʊrɪl/,AN-doo-ril,アンドゥリル,false,,https://hhd.mykkai.com/en/pronounce/anduril/,https://hhd.mykkai.com/ja/pronounce/anduril/
+mark-zuckerberg,Mark Zuckerberg,companies,/mɑːrk ˈzʌkərbɜːrɡ/,MARK ZUK-er-burg,マーク・ザッカーバーグ,false,,https://hhd.mykkai.com/en/pronounce/mark-zuckerberg/,https://hhd.mykkai.com/ja/pronounce/mark-zuckerberg/
+xai,xAI,companies,/ˌɛks eɪˈaɪ/,eks-ay-EYE,エックス・エー・アイ,false,,https://hhd.mykkai.com/en/pronounce/xai/,https://hhd.mykkai.com/ja/pronounce/xai/
